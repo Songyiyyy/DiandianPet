@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>点点视频小窗</title>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="video.css">
+</head>
+<body>
+  <div class="video-window">
+    <header class="title-bar">
+      <div class="tb-left"><span class="tb-dot"></span><span class="tb-title">视频小窗</span><span class="tb-sub">FLOATING</span></div>
+      <div class="win-actions">
+        <button class="win-btn" id="btnTop" title="置顶切换">📌</button>
+        <button class="win-btn close" id="btnClose" title="关闭">✕</button>
+      </div>
+    </header>
+
+    <div class="platform-tabs">
+      <button data-url="https://www.bilibili.com">哔哩哔哩</button>
+      <button data-url="https://www.douyin.com">抖音</button>
+      <button data-url="https://www.kuaishou.com">快手</button>
+      <button data-url="https://www.youtube.com">YouTube</button>
+    </div>
+
+    <div class="url-bar">
+      <input id="urlInput" type="text" placeholder="输入网址，回车打开…">
+      <button class="btn btn-primary btn-sm" id="btnGo">打开</button>
+      <button class="btn btn-ghost btn-sm" id="btnBrowser">浏览器</button>
+    </div>
+
+    <div class="webview-wrap">
+      <webview id="webview" src="about:blank" allowpopups useragent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"></webview>
+      <div class="web-hint" id="webHint">正在加载…<small>部分网站可能限制嵌入，可点「浏览器」打开</small></div>
+    </div>
+
+    <footer class="video-foot">
+      <label>透明度 <input id="opacity" type="range" min="40" max="100" value="100"></label>
+      <span>点点陪你摸鱼 ✿</span>
+    </footer>
+  </div>
+  <script src="../guard.js"></script>
+<script src="video.js"></script>
+</body>
+</html>

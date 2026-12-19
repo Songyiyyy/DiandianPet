@@ -1,0 +1,118 @@
+/* 点点桌面伙伴 - 统一粉色主题 */
+:root {
+  --pink-50: #fff6f9;
+  --pink-100: #ffe9f1;
+  --pink-200: #ffd3e2;
+  --pink-300: #ffb4cd;
+  --pink-400: #ff8fb4;
+  --pink-500: #f9719c;
+  --pink-600: #e85b87;
+  --pink-700: #c94570;
+  --rose: #ff6b95;
+  --cream: #fffafb;
+  --ink: #5b3a47;
+  --ink-2: #8a6474;
+  --muted: #b28d9b;
+  --line: #f6d9e4;
+  --shadow: 0 10px 30px rgba(233, 107, 149, .13);
+  --shadow-sm: 0 4px 14px rgba(233, 107, 149, .10);
+  --radius: 18px;
+  --radius-lg: 26px;
+  --font: "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--pink-50);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--pink-200); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: var(--pink-300); }
+
+input, textarea { font-family: inherit; user-select: text; }
+button { font-family: inherit; cursor: pointer; border: none; outline: none; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 18px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all .18s ease;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--pink-400), var(--pink-600));
+  color: #fff;
+  box-shadow: 0 5px 16px rgba(233, 91, 135, .28);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(233, 91, 135, .36); }
+.btn-primary:active { transform: translateY(0); }
+.btn-soft { background: var(--pink-100); color: var(--pink-700); }
+.btn-soft:hover { background: var(--pink-200); }
+.btn-ghost { background: transparent; color: var(--ink-2); border: 1px solid var(--line); }
+.btn-ghost:hover { background: var(--pink-100); }
+.btn-sm { padding: 6px 12px; font-size: 12px; border-radius: 10px; }
+.btn-danger { background: #ffe2e8; color: #d34067; }
+.btn-danger:hover { background: #ffd0dc; }
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--pink-100);
+  color: var(--pink-700);
+  font-size: 12px;
+}
+
+.title-bar {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px 0 20px;
+  background: rgba(255, 255, 255, .82);
+  border-bottom: 1px solid var(--line);
+  -webkit-app-region: drag;
+  flex: none;
+}
+.title-bar .tb-title { font-weight: 700; font-size: 14px; color: var(--pink-700); letter-spacing: .3px; }
+.win-actions { display: flex; gap: 4px; -webkit-app-region: no-drag; }
+.win-btn {
+  width: 32px; height: 32px;
+  display: grid; place-items: center;
+  border-radius: 9px;
+  color: var(--ink-2);
+  font-size: 15px;
+  transition: background .15s;
+}
+.win-btn:hover { background: var(--pink-100); }
+.win-btn.close:hover { background: #ff6b8b; color: #fff; }
+
+.empty-hint { color: var(--muted); text-align: center; padding: 28px 12px; font-size: 13px; }
+
+.fade-in { animation: fadeIn .3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

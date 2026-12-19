@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Diandian Pet: A Pink Desktop Companion with a Productivity Toolbox for Windows"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Songyiyyy"
+    name: "Songyiyyy"
+repository-code: "https://github.com/Songyiyyy/DiandianPet"
+abstract: >-
+  Diandian Pet is a free, open-source desktop pet application for Windows 10
+  and 11 (x64). It displays an always-on-top animated character that switches
+  between idle, drinking, thinking, slacking and sleeping poses based on system
+  idle time, Pomodoro state and video-window state. It bundles a chat reminder,
+  Pomodoro timer, sticky notes, lunch spinner, clipboard history, windowsill
+  garden, floating video window and a casual mini game. All user data is stored
+  locally and the application runs offline except for the floating video window.
+keywords:
+  - desktop pet
+  - desktop companion
+  - Electron
+  - Windows desktop app
+  - Pomodoro timer
+  - productivity tools
+  - 桌面宠物
+  - 桌宠
+license: MIT
+version: 1.0.1
+date-released: "2026-12-17"

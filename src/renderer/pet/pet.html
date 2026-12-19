@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>点点</title>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="pet.css">
+</head>
+<body>
+  <div id="pet" class="pose-idle">
+    <div class="drag-handle" title="按住拖动点点">⋮⋮</div>
+    <div class="bubble" id="bubble"></div>
+    <div class="stage" id="stage">
+      <div class="glow"></div>
+      <img id="character" src="../../../assets/character.png" draggable="false" alt="点点">
+      <div class="effect" id="effect"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="floor-shadow"></div>
+    <div class="name-tag">点点 · 你的桌面小伙伴</div>
+  </div>
+
+  <div class="quick-menu" id="quickMenu">
+    <button data-act="chat" title="打开聊天框">💬</button>
+    <button data-act="video" title="视频小窗">🎬</button>
+    <button data-act="panel" title="全部工具面板">🧰</button>
+  </div>
+
+  <div class="menu" id="menu">
+    <div class="menu-head">点点的小菜单 <span>✿</span></div>
+    <button data-act="chat"><span class="ico">💬</span>打开聊天框</button>
+    <button data-act="video"><span class="ico">🎬</span>视频小窗</button>
+    <button data-act="panel"><span class="ico">🧰</span>全部工具面板</button>
+    <div class="menu-sep"></div>
+    <button data-act="pose"><span class="ico">🔄</span>换个姿势</button>
+    <button data-act="theme"><span class="ico">🎨</span>自定义形象</button>
+    <div class="menu-sep"></div>
+    <button data-act="quit" class="danger"><span class="ico">👋</span>退出点点</button>
+  </div>
+
+  <script src="../guard.js"></script>
+<script src="pet.js"></script>
+</body>
+</html>

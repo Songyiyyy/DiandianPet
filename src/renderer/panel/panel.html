@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>点点桌面伙伴</title>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">🐾</div>
+      <div>
+        <div class="brand-cn">点点</div>
+        <div class="brand-en">DIANDIAN DESKTOP</div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item" data-view="chat"><span class="ni">💬</span><span><b>陪我聊天</b><small>CHAT</small></span></button>
+      <button class="nav-item active" data-view="dashboard"><span class="ni">🏠</span><span><b>摸鱼工作台</b><small>WORKSPACE</small></span></button>
+      <button class="nav-item" data-view="food"><span class="ni">🍚</span><span><b>今天吃什么</b><small>WHAT TO EAT</small></span></button>
+      <button class="nav-item" data-view="notes"><span class="ni">📝</span><span><b>便签小助手</b><small>NOTES</small></span></button>
+      <button class="nav-item" data-view="pomodoro"><span class="ni">🍅</span><span><b>番茄钟</b><small>FOCUS TIMER</small></span></button>
+      <button class="nav-item" data-view="clipboard"><span class="ni">📋</span><span><b>剪贴板存档</b><small>CLIPBOARD</small></span></button>
+      <button class="nav-item" data-view="garden"><span class="ni">🌷</span><span><b>窗边养花</b><small>GARDEN</small></span></button>
+      <button class="nav-item" data-view="video"><span class="ni">🎬</span><span><b>悬浮视频</b><small>VIDEO</small></span></button>
+      <button class="nav-item" data-view="games"><span class="ni">🎮</span><span><b>小游戏</b><small>MINI GAMES</small></span></button>
+      <div class="nav-sep"></div>
+      <button class="nav-item" data-view="theme"><span class="ni">🎨</span><span><b>形象与主题</b><small>APPEARANCE</small></span></button>
+      <button class="nav-item" data-view="settings"><span class="ni">⚙️</span><span><b>偏好设置</b><small>SETTINGS</small></span></button>
+    </nav>
+    <div class="sidebar-foot">v1.0 · 陪你认真摸鱼 ✿</div>
+  </aside>
+
+  <main class="main">
+    <header class="title-bar">
+      <div class="tb-left">
+        <span class="tb-dot"></span>
+        <span class="tb-title" id="pageTitle">摸鱼工作台</span>
+        <span class="tb-sub" id="pageSub">WORKSPACE</span>
+      </div>
+      <div class="win-actions">
+        <button class="win-btn" id="btnMin" title="最小化">─</button>
+        <button class="win-btn" id="btnMax" title="最大化">□</button>
+        <button class="win-btn close" id="btnClose" title="关闭">✕</button>
+      </div>
+    </header>
+
+    <div class="content" id="content">
+
+      <!-- ============ DASHBOARD ============ -->
+      <section class="view active" data-view="dashboard">
+        <div class="view-head">
+          <div><h1>摸鱼工作台</h1><p id="dateLine"></p></div>
+          <span class="chip">✿ 今天也要元气满满</span>
+        </div>
+
+        <div class="card status-card">
+          <img src="../../../assets/character.png" class="status-avatar" alt="点点">
+          <div class="status-text">
+            <h2>认真休息，也很重要。</h2>
+            <p id="greeting">点点正在偷偷看着你，记得多喝水、多眨眼哦~</p>
+          </div>
+          <div class="status-quote" id="quote">今天也要好好照顾自己呀 ✿</div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="card stat-card"><div class="stat-ico pink">🌸</div><div><small>今日状态</small><b id="statMood">摸鱼中</b></div></div>
+          <div class="card stat-card"><div class="stat-ico blue">💧</div><div><small>今日喝水</small><b id="statWater">0 杯</b></div></div>
+          <div class="card stat-card"><div class="stat-ico orange">⏱️</div><div><small>专注时长</small><b id="statFocus">0 分钟</b></div></div>
+          <div class="card stat-card"><div class="stat-ico green">🌱</div><div><small>花园花朵</small><b id="statFlowers">0 朵</b></div></div>
+        </div>
+
+        <div class="section-head"><h3>我的摸鱼工具箱</h3><span>点点卡片，马上出发</span></div>
+        <div class="tool-grid">
+          <button class="card tool-card" data-go="chat"><span class="tc-ico">💬</span><b>陪我聊天</b><small>和点点说说话，设置提醒</small></button>
+          <button class="card tool-card" data-go="pomodoro"><span class="tc-ico">🍅</span><b>番茄钟</b><small>专注一会儿，休息一会儿</small></button>
+          <button class="card tool-card" data-go="notes"><span class="tc-ico">📝</span><b>便签小助手</b><small>把小想法都记下来</small></button>
+          <button class="card tool-card" data-go="food"><span class="tc-ico">🍚</span><b>今天吃什么</b><small>选择困难症的救星</small></button>
+          <button class="card tool-card" data-go="clipboard"><span class="tc-ico">📋</span><b>剪贴板存档</b><small>复制过的内容都在这里</small></button>
+          <button class="card tool-card" data-go="garden"><span class="tc-ico">🌷</span><b>窗边养花</b><small>浇浇水，看花慢慢长大</small></button>
+          <button class="card tool-card" data-go="video"><span class="tc-ico">🎬</span><b>悬浮视频</b><small>边工作边刷小窗视频</small></button>
+          <button class="card tool-card" data-go="games"><span class="tc-ico">🎮</span><b>一分钟小游戏</b><small>抓泡泡，放松一下</small></button>
+        </div>
+
+        <div class="quick-row">
+          <button class="btn btn-soft" id="quickWater">💧 喝杯水打卡</button>
+          <button class="btn btn-soft" id="quickChat">💬 打开聊天框</button>
+          <button class="btn btn-soft" id="quickVideo">🎬 视频小窗</button>
+          <button class="btn btn-ghost" id="quickPoke">戳戳点点</button>
+        </div>
+      </section>
+
+      <!-- ============ CHAT ============ -->
+      <section class="view" data-view="chat">
+        <div class="view-head"><div><h1>陪我聊天</h1><p>点点的脑回路有点可爱，想说什么都可以~</p></div><span class="chip">💬 CHAT</span></div>
+        <div class="chat-layout">
+          <div class="card chat-box">
+            <div class="chat-msgs" id="chatMsgs"></div>
+            <div class="chat-input-row">
+              <input id="chatInput" type="text" placeholder="和点点说点什么…" autocomplete="off">
+              <button class="btn btn-primary" id="chatSend">发送</button>
+            </div>
+          </div>
+          <div class="side-stack">
+            <div class="card pad">
+              <h3>⏰ 聊天提醒</h3>
+              <p class="hint">到时间点点会弹窗提醒你</p>
+              <input id="remindText" type="text" placeholder="要提醒我做什么？">
+              <input id="remindTime" type="datetime-local">
+              <button class="btn btn-primary btn-sm full" id="remindAdd">添加提醒</button>
+              <div id="remindList" class="remind-list"></div>
+            </div>
+            <div class="card pad">
+              <h3>🌸 快捷话题</h3>
+              <div class="topic-list" id="topicList">
+                <button data-q="今天天气怎么样">今天天气怎么样？</button>
+                <button data-q="讲个笑话">讲个笑话</button>
+                <button data-q="我有点累">我有点累</button>
+                <button data-q="陪我摸鱼">陪我摸鱼</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FOOD ============ -->
+      <section class="view" data-view="food">
+        <div class="view-head"><div><h1>今天吃什么</h1><p>转一转转盘，把选择困难交给命运~</p></div><span class="chip">🍚 WHAT TO EAT</span></div>
+        <div class="food-layout">
+          <div class="card wheel-wrap">
+            <canvas id="wheel" width="360" height="360"></canvas>
+            <div class="wheel-pointer"></div>
+            <button class="spin-btn" id="spinBtn">开始转</button>
+          </div>
+          <div class="side-stack">
+            <div class="card pad result-card">
+              <h3>🎉 今日推荐</h3>
+              <div id="foodResult">点「开始转」看看命运的选择</div>
+              <button class="btn btn-soft btn-sm" id="foodAgain">再转一次</button>
+            </div>
+            <div class="card pad">
+              <h3>🍽️ 编辑候选</h3>
+              <p class="hint">一行一个，改完自动保存</p>
+              <textarea id="foodOptions" rows="8"></textarea>
+              <button class="btn btn-primary btn-sm full" id="foodSave">保存选项</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ NOTES ============ -->
+      <section class="view" data-view="notes">
+        <div class="view-head"><div><h1>便签小助手</h1><p>灵感、待办、小秘密，都贴在墙上吧~</p></div><button class="btn btn-primary" id="noteAdd">＋ 新建便签</button></div>
+        <div class="notes-grid" id="notesGrid"></div>
+      </section>
+
+      <!-- ============ POMODORO ============ -->
+      <section class="view" data-view="pomodoro">
+        <div class="view-head"><div><h1>番茄钟</h1><p>专注 25 分钟，休息 5 分钟，张弛有度~</p></div><span class="chip">🍅 FOCUS</span></div>
+        <div class="pomo-layout">
+          <div class="card pomo-main">
+            <div class="pomo-tabs">
+              <button class="active" data-mode="focus">专注</button>
+              <button data-mode="short">短休息</button>
+              <button data-mode="long">长休息</button>
+            </div>
+            <div class="pomo-ring">
+              <svg viewBox="0 0 220 220">
+                <circle class="ring-bg" cx="110" cy="110" r="96"></circle>
+                <circle class="ring-fg" id="ringFg" cx="110" cy="110" r="96"></circle>
+              </svg>
+              <div class="pomo-time" id="pomoTime">25:00</div>
+            </div>
+            <div class="pomo-controls">
+              <button class="btn btn-primary" id="pomoStart">开始专注</button>
+              <button class="btn btn-soft" id="pomoPause">暂停</button>
+              <button class="btn btn-ghost" id="pomoReset">重置</button>
+            </div>
+            <div class="pomo-settings">
+              <label>专注 <input id="cfgFocus" type="number" min="1" max="120" value="25"> 分钟</label>
+              <label>短休 <input id="cfgShort" type="number" min="1" max="60" value="5"> 分钟</label>
+              <label>长休 <input id="cfgLong" type="number" min="1" max="60" value="15"> 分钟</label>
+            </div>
+          </div>
+          <div class="card pad">
+            <h3>📊 今日专注</h3>
+            <div class="pomo-stats"><div><small>完成番茄</small><b id="pomoCount">0</b></div><div><small>专注分钟</small><b id="pomoMinutes">0</b></div></div>
+            <h3 style="margin-top:18px">🌿 小提示</h3>
+            <p class="hint">每完成一个番茄钟，就去接杯水、伸个懒腰吧。点点会替你看着时间~</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CLIPBOARD ============ -->
+      <section class="view" data-view="clipboard">
+        <div class="view-head"><div><h1>剪贴板存档</h1><p>复制过的内容会自动留在这里，不怕找不到~</p></div><div><button class="btn btn-ghost btn-sm" id="clipClear">清空</button></div></div>
+        <div class="card clip-toolbar">
+          <input id="clipSearch" type="text" placeholder="搜索存档内容…">
+          <label class="switch"><input type="checkbox" id="clipEnabled" checked><span></span>自动记录剪贴板</label>
+        </div>
+        <div class="clip-list" id="clipList"></div>
+      </section>
+
+      <!-- ============ GARDEN ============ -->
+      <section class="view" data-view="garden">
+        <div class="view-head"><div><h1>窗边养花</h1><p>每天浇浇水，看小花慢慢长大~</p></div><span class="chip" id="gardenDate"></span></div>
+        <div class="garden-grid" id="gardenGrid"></div>
+        <div class="card pad garden-tip"><span>🌼</span><p>小提示：每株植物每天可以浇水 3 次。长大后会开花哦，记得常回来看看它们~</p></div>
+      </section>
+
+      <!-- ============ VIDEO ============ -->
+      <section class="view" data-view="video">
+        <div class="view-head"><div><h1>悬浮视频</h1><p>开一个小窗挂在屏幕边，边做事边看~</p></div><button class="btn btn-primary" id="openVideoBtn">🎬 打开视频小窗</button></div>
+        <div class="card pad video-intro">
+          <div class="vi-emoji">📺</div>
+          <h2>视频小窗，专注摸鱼两不误</h2>
+          <p>点上面的按钮打开悬浮小窗，可以切换平台、输入网址，还能置顶和调透明度。</p>
+          <div class="platform-row">
+            <button data-url="https://www.bilibili.com">哔哩哔哩</button>
+            <button data-url="https://www.douyin.com">抖音</button>
+            <button data-url="https://www.kuaishou.com">快手</button>
+            <button data-url="https://www.youtube.com">YouTube</button>
+          </div>
+          <p class="hint">小提示：部分网站不允许被嵌入，若页面空白可点击「在浏览器打开」。</p>
+        </div>
+      </section>
+
+      <!-- ============ GAMES ============ -->
+      <section class="view" data-view="games">
+        <div class="view-head"><div><h1>一分钟小游戏</h1><p>累了就玩一会儿，点点陪你~</p></div><span class="chip">🎮 MINI GAMES</span></div>
+        <div class="game-card card">
+          <div class="game-head"><div><h2>🫧 抓泡泡</h2><p>30 秒内点到尽量多的泡泡！</p></div><div class="game-score">得分 <b id="gameScore">0</b></div></div>
+          <div class="game-area" id="gameArea">
+            <div id="gameOverlay" class="game-overlay">
+              <b>做好准备了吗？</b><button class="btn btn-primary" id="gameStart">开始游戏</button>
+            </div>
+          </div>
+          <div class="game-foot"><span id="gameTime">剩余 30 秒</span><button class="btn btn-soft btn-sm" id="gameAgain">重新开始</button></div>
+        </div>
+      </section>
+
+      <!-- ============ THEME ============ -->
+      <section class="view" data-view="theme">
+        <div class="view-head"><div><h1>形象与主题</h1><p>把点点变成你喜欢的样子~</p></div><span class="chip">🎨 APPEARANCE</span></div>
+        <div class="theme-layout">
+          <div class="card pad theme-preview">
+            <h3>当前形象</h3>
+            <img id="themePreviewImg" src="../../../assets/character.png" alt="角色预览">
+            <p class="hint">这是你桌面上看到的样子</p>
+          </div>
+          <div class="card pad theme-controls">
+            <h3>自定义角色</h3>
+            <p class="hint">上传一张图片，建议使用透明背景 PNG，效果最佳</p>
+            <div class="theme-btns">
+              <button class="btn btn-primary" id="uploadChar">📷 上传图片</button>
+              <button class="btn btn-ghost" id="resetChar">恢复默认</button>
+            </div>
+            <div class="field">
+              <label>角色大小 <span id="sizeVal">210</span> px</label>
+              <input id="sizeRange" type="range" min="160" max="280" value="210">
+            </div>
+            <div class="field">
+              <label>说话音量</label>
+              <label class="switch"><input type="checkbox" id="soundEnabled" checked><span></span>开启可爱音效</label>
+            </div>
+            <button class="btn btn-soft full" id="themeApply">保存并应用</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SETTINGS ============ -->
+      <section class="view" data-view="settings">
+        <div class="view-head"><div><h1>偏好设置</h1><p>让点点更懂你的习惯~</p></div><span class="chip">⚙️ SETTINGS</span></div>
+        <div class="card pad settings-card">
+          <h3>🧠 行为</h3>
+          <label class="setting-row"><span><b>自动切换姿态</b><small>根据使用状态自动喝水、思考、摸鱼、打瞌睡</small></span><label class="switch"><input type="checkbox" id="setAutoPose" checked><span></span></label></label>
+          <label class="setting-row"><span><b>可爱音效</b><small>戳一戳时的轻快提示音</small></span><label class="switch"><input type="checkbox" id="setSound" checked><span></span></label></label>
+          <h3>📋 剪贴板</h3>
+          <label class="setting-row"><span><b>自动记录剪贴板</b><small>复制的文字会自动存档，最多保留 200 条</small></span><label class="switch"><input type="checkbox" id="setClipboard" checked><span></span></label></label>
+          <h3>🎬 视频小窗</h3>
+          <label class="setting-row"><span><b>视频窗口置顶</b><small>打开视频小窗时始终显示在最前</small></span><label class="switch"><input type="checkbox" id="setVideoTop" checked><span></span></label></label>
+          <h3>💾 数据管理</h3>
+          <div class="setting-btns">
+            <button class="btn btn-soft" id="exportData">导出数据</button>
+            <button class="btn btn-danger" id="clearAll">清空所有数据</button>
+          </div>
+          <p class="hint" style="margin-top:10px">所有数据都保存在本机，不会上传到任何服务器。</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+<script src="../guard.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>
