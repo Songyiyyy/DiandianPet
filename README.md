@@ -4,7 +4,7 @@
 
 **点点桌面伙伴**是一款免费开源的 Windows 桌面宠物应用。 [阅读中文指南](README.zh-CN.md)
 
-**[Download for Windows x64](https://github.com/Songyiyyy/DiandianPet/releases)** · [Source code](https://github.com/Songyiyyy/DiandianPet) · [Report an issue](https://github.com/Songyiyyy/DiandianPet/issues)
+**[Download for Windows x64](https://github.com/Songyiyyy/DiandianPet/releases/download/v1.0.1/DiandianPet-1.0.1-win.exe)** · [Source code](https://github.com/Songyiyyy/DiandianPet) · [Report an issue](https://github.com/Songyiyyy/DiandianPet/issues)
 
 ![Diandian Pet character artwork — a pink-themed anime maid used as the default desktop companion](assets/character.png)
 
@@ -21,7 +21,7 @@
 
 ## How do I get a desktop pet on Windows?
 
-1. Download the installer from the [Releases page](https://github.com/Songyiyyy/DiandianPet/releases) (or grab the portable ZIP). The NSIS installer runs per-user and does not need administrator rights.
+1. Download the installer from the [Releases page](https://github.com/Songyiyyy/DiandianPet/releases/download/v1.0.1/DiandianPet-1.0.1-win.exe) (or grab the [portable ZIP](https://github.com/Songyiyyy/DiandianPet/releases/download/v1.0.1/DiandianPet-1.0.1-win.zip)). The NSIS installer runs per-user and does not need administrator rights.
 2. Launch **Diandian Pet**. The character appears in the lower-right corner of your screen. Click once to meet her.
 3. Click or poke the character for a cute reaction, right-click for the quick menu, or double-click to open the full **tool panel**. The pink bar on top of the character is the drag handle.
 4. The system-tray icon reopens the panel, chat or video window, and quits the app. Closing a panel never quits the pet.

@@ -4,7 +4,7 @@
 
 **Diandian Pet** brings a pink desktop companion and a pocket toolbox to Windows. [Read the English guide](README.md)
 
-**[下载 Windows x64 安装包](https://github.com/Songyiyyy/DiandianPet/releases)** · [源码仓库](https://github.com/Songyiyyy/DiandianPet) · [报告问题](https://github.com/Songyiyyy/DiandianPet/issues)
+**[下载 Windows x64 安装包](https://github.com/Songyiyyy/DiandianPet/releases/download/v1.0.1/DiandianPet-1.0.1-win.exe)** · [源码仓库](https://github.com/Songyiyyy/DiandianPet) · [报告问题](https://github.com/Songyiyyy/DiandianPet/issues)
 
 ![点点桌面伙伴角色立绘，粉色系女仆形象，作为默认桌面宠物](assets/character.png)
 
@@ -21,7 +21,7 @@
 
 ## 怎样在 Windows 桌面上养一只桌宠？
 
-1. 从 [Releases 页面](https://github.com/Songyiyyy/DiandianPet/releases) 下载安装包（或免安装便携 ZIP）。NSIS 安装包按当前用户安装，无需管理员权限。
+1. 从 [Releases 页面](https://github.com/Songyiyyy/DiandianPet/releases/download/v1.0.1/DiandianPet-1.0.1-win.exe) 下载安装包（或[免安装便携 ZIP](https://github.com/Songyiyyy/DiandianPet/releases/download/v1.0.1/DiandianPet-1.0.1-win.zip)）。NSIS 安装包按当前用户安装，无需管理员权限。
 2. 启动 **点点桌面伙伴**，角色会出现在屏幕右下角。点一下她就算认识了。
 3. 左键点击或戳一戳会有可爱反馈；右键弹出快捷菜单；双击打开完整的**工具面板**。角色顶部的粉色条是拖动把手。
 4. 系统托盘图标可以重新打开面板、聊天框、视频小窗或退出应用。关闭面板不会退出桌宠。
